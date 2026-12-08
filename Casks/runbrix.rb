@@ -1,6 +1,6 @@
 cask "runbrix" do
-  version "2026.12.5,17"
-  sha256 "00e4f6417ab9f1cc10230d0ded5c2aba4494139ee4a0d8096330782ac3be8b0f"
+  version "2026.12.6,18"
+  sha256 "b9b3fbf273cce170e806855abc53f510da3cfc528e3ce9eab9acc5db8016cd28"
 
   url "https://downloads.runbrix.app/Runbrix-#{version.csv.second}.dmg"
   name "Runbrix"
